@@ -1,7 +1,17 @@
+import { Navigation } from "./components/Navigation";
+import { Hero } from "./components/Hero";
+import { Carousel } from "./components/Carousel";
+
 import "./App.css";
 
-function App() {
-  return <></>;
+export function App() {
+  return (
+    <>
+      <Navigation />
+      <main>
+        <Hero />
+        <Carousel />
+      </main>
+    </>
+  );
 }
-
-export default App;
